@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript Tasks</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <section>
+      <h2>Task 1: Color Picker</h2>
+      <form>
+        <p>Choose a color:</p>
+        <label>
+          <input type="radio" name="color" value="red" checked />
+          Red
+        </label>
+        <label>
+          <input type="radio" name="color" value="white" />
+          White
+        </label>
+        <label>
+          <input type="radio" name="color" value="green" />
+          Green
+        </label>
+      </form>
+    </section>
+
+    <section>
+      <h2>Task 2: Name Input</h2>
+      <input type="text" placeholder="Ваше ім'я?" id="name-input" />
+      <h1>Привіт, <span id="name-output">незнайомець</span>!</h1>
+    </section>
+
+    <section>
+      <h2>Task 3: Validation Input</h2>
+      <input
+        type="text"
+        id="validation-input"
+        data-length="6"
+        placeholder="Введи 6 символів"
+      />
+    </section>
+
+    <section>
+      <h2>Task 4: Font Size Control</h2>
+      <input id="font-size-control" type="range" min="10" max="50" value="16" />
+      <br />
+      <span id="text">Абракадабра!</span>
+    </section>
+
+    <script src="./index.js"></script>
+  </body>
+</html>
